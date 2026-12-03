@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Do You Need Business Architecture Before BI, Analytics, or AI? | Martin Consulting Solutions</title>
+  <meta name="description" content="You can build dashboards and run data analytics without business architecture, but they rarely become numbers a whole organization trusts. Here is what goes wrong, when it is fine to skip, and why AI raises the stakes." />
+  <meta name="author" content="Jeremy Martin" />
+  <link rel="canonical" href="https://www.martincs.org/resources/business-architecture-before-bi-and-ai/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Do You Need Business Architecture Before BI, Analytics, or AI? | Martin Consulting Solutions" />
+  <meta property="og:description" content="You can build dashboards and run data analytics without business architecture, but they rarely become numbers a whole organization trusts. Here is what goes wrong, when it is fine to skip, and why AI raises the stakes." />
+  <meta property="og:url" content="https://www.martincs.org/resources/business-architecture-before-bi-and-ai/" />
+  <meta property="og:site_name" content="Martin Consulting Solutions" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Do you need business architecture before BI, analytics, or AI?", "description": "You can build dashboards and run data analytics without business architecture, but they rarely become numbers a whole organization trusts. Here is what goes wrong, when it is fine to skip, and why AI raises the stakes.", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "mainEntityOfPage": "https://www.martincs.org/resources/business-architecture-before-bi-and-ai/", "author": {"@type": "Person", "name": "Jeremy Martin", "jobTitle": "Senior Business Architect", "worksFor": {"@type": "Organization", "name": "Martin Consulting Solutions LLC", "url": "https://www.martincs.org"}}, "publisher": {"@type": "Organization", "name": "Martin Consulting Solutions LLC", "url": "https://www.martincs.org", "logo": {"@type": "ImageObject", "url": "https://www.martincs.org/logo.png"}}, "citation": [{"@type": "CreativeWork", "name": "Business Architecture Guild and the Federation of Enterprise Architecture Professional Organizations, May 20, 2017: Collaborative Industry Consortium Announces New Definition of Business Architecture.", "url": "https://www.pr.com/press-release/717048"}, {"@type": "CreativeWork", "name": "National Institute of Standards and Technology, 2023: AI Risk Management Framework 1.0, Core, section 5.2 (Map).", "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you need business architecture before BI, analytics, or AI?", "acceptedAnswer": {"@type": "Answer", "text": "Not to get started. You can build dashboards and run analytics without it. What you rarely get is numbers the whole organization trusts and acts on. Business architecture is the agreement on what the business does, what its numbers mean, and who owns them. Reporting tools and AI tools both depend on that agreement. A light version fits on a few pages, and you can start it this week."}}, {"@type": "Question", "name": "What goes wrong when BI and analytics are built without business architecture?", "acceptedAnswer": {"@type": "Answer", "text": "The same number gets calculated several ways, reports pile up with no official version, nobody owns the rules behind a number, and leadership sees charts that change nothing. None of these is a software problem, so new software does not fix them."}}, {"@type": "Question", "name": "When is it fine to skip business architecture?", "acceptedAnswer": {"@type": "Answer", "text": "In two cases: one team tracking its own well-understood work, and an early trial of a tool or data source. The trouble starts when a report leaves the team that built it and someone else makes a decision from it."}}, {"@type": "Question", "name": "What does a light version of business architecture look like?", "acceptedAnswer": {"@type": "Answer", "text": "4 short documents: a decisions list, number definitions, named owners, and a change log. Start with one number leadership argues about, ask 3 people how they calculate it, lay the answers side by side, agree one definition, and write down the decision."}}]}</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:  { DEFAULT: '#2c4a6b', light: '#3d5f85', dark: '#1e3349' },
+            gold:  { DEFAULT: '#e8a820', light: '#f0c050', dark: '#c48a10' },
+            sky:   { DEFAULT: '#3b9fd4', light: '#5eb5e4', dark: '#2a7aaa' },
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    .prose-mcs h2 { margin-top: 2.5rem; font-size: 1.5rem; line-height: 2rem; font-weight: 700; color: #2c4a6b; letter-spacing: -0.01em; }
+    .prose-mcs h3 { margin-top: 1.5rem; font-size: 1.1rem; font-weight: 700; color: #2c4a6b; }
+    .prose-mcs p { margin-top: 0.9rem; line-height: 1.8; color: #334155; }
+    .prose-mcs ul, .prose-mcs ol { margin-top: 0.9rem; padding-left: 1.4rem; color: #334155; line-height: 1.8; }
+    .prose-mcs ul { list-style: disc; } .prose-mcs ol { list-style: decimal; }
+    .prose-mcs li { margin-top: 0.35rem; }
+    .prose-mcs a { color: #2a7aaa; text-decoration: underline; }
+    .prose-mcs table { margin-top: 1rem; width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    .prose-mcs th { text-align: left; background: #f1f5f9; color: #2c4a6b; padding: 0.6rem 0.75rem; border-bottom: 1px solid #e2e8f0; }
+    .prose-mcs td { vertical-align: top; padding: 0.6rem 0.75rem; border-bottom: 1px solid #e2e8f0; color: #334155; line-height: 1.6; }
+    .prose-mcs .scroll { overflow-x: auto; border-radius: 1rem; border: 1px solid #e2e8f0; background: #fff; margin-top: 1rem; }
+    .prose-mcs .scroll table { margin-top: 0; }
+    .prose-mcs th { background: #2c4a6b !important; color: #fff !important; border-bottom: 0 !important; }
+    .prose-mcs tr:nth-child(odd) td { background: #f8fafc; }
+    .prose-mcs td:first-child strong { color: #2c4a6b; }
+    .prose-mcs h2 { padding-left: 0.85rem; border-left: 4px solid #e8a820; }
+    .prose-mcs h3 { color: #2a7aaa !important; }
+    .prose-mcs ol > li::marker { color: #c48a10; font-weight: 700; }
+    .prose-mcs ul > li::marker { color: #3b9fd4; }
+    .hero-gradient { background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(59,159,212,0.18), transparent 65%), linear-gradient(160deg, #0f1f33 0%, #1e3349 45%, #2c4a6b 100%); }
+    .brandbar { display: flex; height: 4px; } .brandbar span { flex: 1; }
+    @media (prefers-reduced-motion: no-preference) {
+      .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+      .js .reveal.in { opacity: 1; transform: none; }
+    }
+    .prose-mcs figure { margin: 2rem 0 0; }
+    .prose-mcs figure img { width: 100%; height: auto; border-radius: 1.25rem; box-shadow: 0 30px 70px -35px rgba(15,31,51,.55); }
+    .prose-mcs figcaption { margin-top: .6rem; font-size: .8rem; color: #64748b; text-align: center; }
+    .steps { display: grid; gap: 1rem; margin-top: 1.25rem; }
+    @media (min-width: 640px) { .steps { grid-template-columns: 1fr 1fr; } }
+    .step { background: #fff; border: 1px solid #e2e8f0; border-top: 4px solid var(--c); border-radius: 1.25rem; padding: 1.25rem; }
+    .step h3 { margin-top: 0 !important; display: flex; align-items: center; gap: .6rem; color: #2c4a6b !important; }
+    .step .num { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 999px; background: var(--c); color: #0f1f33; font-weight: 800; font-size: .95rem; }
+    .step p { margin-top: .6rem !important; font-size: .95rem; line-height: 1.65 !important; }
+    .chip { display: inline-block; border-radius: 999px; padding: .15rem .7rem; font-weight: 700; font-size: .82rem; color: #0f1f33; white-space: nowrap; }
+    .layers { margin-top: 1.5rem; display: flex; flex-direction: column; align-items: center; gap: .45rem; }
+    .layer { display: flex; align-items: center; gap: .75rem; border-radius: .9rem; padding: .7rem 1rem; color: #fff; font-weight: 700; box-shadow: 0 10px 24px -16px rgba(15,31,51,.6); }
+    .layer span { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.7rem; height: 1.7rem; border-radius: 999px; background: rgba(255,255,255,.22); font-size: .85rem; }
+    .layer small { font-weight: 500; opacity: .9; font-size: .82rem; }
+    .lessons { display: grid; gap: 1rem; margin-top: 1.25rem; }
+    @media (min-width: 640px) { .lessons { grid-template-columns: repeat(3, 1fr); } }
+    .lesson { background: #fff; border: 1px solid #e2e8f0; border-radius: 1.25rem; padding: 1.25rem; }
+    .lesson svg { width: 2rem; height: 2rem; color: #c48a10; }
+    .lesson p { margin-top: .6rem !important; font-size: .93rem; line-height: 1.6 !important; }
+  </style>
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+
+<body class="font-sans antialiased bg-slate-50 text-slate-900">
+
+  <header class="sticky top-0 z-50 border-b border-slate-200/60 bg-white/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 lg:px-8">
+      <a href="/" class="flex items-center"><img src="/logo.png" alt="Martin Consulting Solutions" class="h-10 w-auto" /></a>
+      <nav class="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
+        <a href="/#services" class="transition hover:text-navy">Services</a>
+        <a href="/#about" class="transition hover:text-navy">About</a>
+        <a href="/#approach" class="transition hover:text-navy">Our Approach</a>
+        <a href="/ai-visibility/" class="transition hover:text-navy">AI Visibility</a>
+        <a href="/resources/" class="font-semibold text-navy">Resources</a>
+        <a href="/#contact" class="ml-2 rounded-xl bg-navy px-5 py-2.5 font-semibold text-white transition hover:bg-navy-light">Get in Touch</a>
+      </nav>
+      <a href="/resources/" class="rounded-xl bg-navy px-4 py-2 text-sm font-semibold text-white md:hidden">Resources</a>
+    </div>
+  </header>
+
+  <section class="hero-gradient px-6 py-14 text-white lg:py-20">
+    <div class="mx-auto max-w-3xl">
+      <div class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-sky-300">Guide · Business architecture</div>
+      <h1 class="mt-5 text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl" style="line-height:1.15">Do you need business architecture before BI, analytics, or AI?</h1>
+      <p class="mt-5 text-sm text-slate-300">By Jeremy Martin, Martin Consulting Solutions · Published December 3, 2026 · 5 minute read</p>
+    </div>
+  </section>
+  <div class="brandbar"><span style="background:#e8a820"></span><span style="background:#3b9fd4"></span><span style="background:#3d5f85"></span><span style="background:#1e3349"></span></div>
+  <main class="px-6 py-12 lg:py-16">
+    <article class="prose-mcs mx-auto max-w-3xl">
+
+      <div class="reveal rounded-[1.25rem] border-l-4 p-5 shadow-sm" style="border-color:#e8a820;background:#fef8e7">
+        <p style="margin-top:0"><strong class="text-navy">TL;DR:</strong> Not to get started. You can build dashboards and run analytics without it. What you rarely get is numbers the whole organization trusts and acts on. Business architecture is the agreement on what the business does, what its numbers mean, and who owns them. Reporting tools and AI tools both depend on that agreement. A light version fits on a few pages, and you can start it this week.</p>
+      </div>
+
+      <h2>What is business architecture, in plain words?</h2>
+      <p>Business architecture is a written picture of how an organization works: what it does, how the work moves from start to finish, what information it uses, and who is responsible for each part.</p>
+      <p>The Business Architecture Guild and the Federation of Enterprise Architecture Professional Organizations adopted a shared definition in January 2017. It describes business architecture as a set of connected views of a business: its capabilities, how it delivers value from end to end, its information, and its organizational structure, and how those relate to strategy, products, policies, and projects. [1]</p>
+      <p>For this guide, the part that matters is small. Before anyone builds a report, 3 questions have answers in writing:</p>
+      <ol>
+        <li><strong>What decision is this number for?</strong></li>
+        <li><strong>What exactly does the number mean?</strong></li>
+        <li><strong>Who owns it, and who approves a change to it?</strong></li>
+      </ol>
+      <p>Business intelligence (BI) and data analytics are the reporting side: the dashboards, charts, and analysis a team uses to see how the business is doing and why. This guide treats them together, because they fail the same way.</p>
+      <p>Data management is a neighbor, not the subject here. It covers how data is stored, protected, and kept accurate. The questions of what a number means and who owns it sit where the two meet, and that is the part this guide covers.</p>
+
+      <h2>What goes wrong when BI and analytics are built without it?</h2>
+      <p>The tools work. The trouble shows up in meetings.</p>
+      <ul>
+        <li><strong>The same number, calculated 3 ways.</strong> Finance, operations, and a program office each report "active clients" and get different totals. Each is right by its own definition. The meeting is spent on whose number is correct.</li>
+        <li><strong>Reports pile up.</strong> Each team builds dashboards that answer its own questions. Nobody can say which report is the official one.</li>
+        <li><strong>Nobody owns the rules.</strong> The logic behind a number lives in a spreadsheet, a database query, and one person's memory. When that person leaves, the logic leaves too.</li>
+        <li><strong>Charts that change nothing.</strong> Leadership can see the numbers and still cannot say what to do differently on Monday.</li>
+      </ul>
+      <p>None of these is a software problem, so new software does not fix them.</p>
+      <p><strong>A small example from our own product.</strong> On November 23, 2026 we added a measure to Meridian, the tool we built, called "own site quoted by AI." The plan described it as the share of all source links in AI answers that pointed to the client's site. The build counted the share of answers that linked to the site at least once. One name, two different numbers. We caught it the same day, chose the second, and wrote the definition beside the number. It happens to a 1-person team on a measure 1 day old. It happens faster with 5 departments and 10 years of reports.</p>
+
+      <h2>Where does this view come from?</h2>
+      <p>In October 2020 Jeremy Martin was a senior analyst in the project office of a regional hospital system, working with senior leadership and the executive team. He kept seeing the same gap: the organization's objectives, the information leaders had, and the way projects were chosen and run did not line up. He made the case for a formal business architecture practice, and leadership decided one was needed.</p>
+      <p>The first change was practical. The architecture team and the project office began working together on a set schedule, in what they called a war room, to plan, standardize how work was done, and decide which initiatives came first.</p>
+      <p>That is the pattern this guide describes. The tools were not the gap. The agreement was.</p>
+
+      <h2>When is it fine to skip it?</h2>
+      <p>Two cases.</p>
+      <ul>
+        <li><strong>One team, one well-understood job.</strong> A single office tracking its own workload does not need an organization-wide agreement to count its own cases.</li>
+        <li><strong>An early trial.</strong> If you are testing a tool or a data source to see whether it is worth pursuing, build the trial first. Just do not let the trial become the official report without the 3 questions answered.</li>
+      </ul>
+      <p>The trouble starts when a report leaves the team that built it and someone else makes a decision from it.</p>
+
+      <h2>Does the same apply to AI?</h2>
+      <p>In our view it applies with more force. This is our reasoning, not a study.</p>
+      <p>An AI assistant answers from the records and definitions it is given. If two offices define "active client" differently, a dashboard shows two numbers and someone notices. An assistant picks one, or blends them, and answers in a single confident sentence. The disagreement is still there. It has only become harder to see.</p>
+      <p>The federal government's guidance points the same way. The AI Risk Management Framework from the National Institute of Standards and Technology asks an organization to establish the context for an AI system before deciding whether to go ahead: "The map function establishes the context to frame risks related to an AI system." [2] In practice that is business architecture work: knowing what the work is, what the information means, and who decides.</p>
+      <p>So the order matters. Agree what the numbers mean, then build the reports and the analysis, then add the assistant. Each step is cheaper when the one before it is done.</p>
+
+      <h2>What does a light version look like?</h2>
+      <p>You do not need a large program or a new department. For most teams the light version is 4 short documents.</p>
+      <div class="scroll reveal"><table>
+        <tr><th>Document</th><th>What It Holds</th><th>Length</th></tr>
+        <tr><td><strong>Decisions List</strong></td><td>The decisions leadership makes on a regular schedule, and what each one needs to know</td><td>1 page</td></tr>
+        <tr><td><strong>Number Definitions</strong></td><td>Each number on that list: its exact meaning, where it comes from, and what is left out</td><td>1 line per number</td></tr>
+        <tr><td><strong>Owners</strong></td><td>A named person for each number, and who approves a change to its definition</td><td>1 page</td></tr>
+        <tr><td><strong>Change Log</strong></td><td>Each change to a definition, with the date and the reason</td><td>Grows over time</td></tr>
+      </table></div>
+      <p>Keep them where everyone can read them. A definition nobody can find is the same as no definition.</p>
+
+      <h2>How do you start this week?</h2>
+      <div class="steps">
+        <div class="step reveal" style="--c:#f3bc18"><h3><span class="num">1</span>Pick 1 Number</h3><p>Choose the one leadership argues about most.</p></div>
+        <div class="step reveal" style="--c:#48aadf"><h3><span class="num">2</span>Ask 3 People</h3><p>Ask 3 people who report it to write down how they calculate it, separately.</p></div>
+        <div class="step reveal" style="--c:#7aa7e6"><h3><span class="num">3</span>Lay the Answers Side by Side</h3><p>The differences are your first findings.</p></div>
+        <div class="step reveal" style="--c:#3fc79a"><h3><span class="num">4</span>Agree 1 Definition</h3><p>Settle the meaning and name its owner.</p></div>
+        <div class="step reveal" style="--c:#b48cf2"><h3><span class="num">5</span>Write Down the Decision</h3><p>Record what was agreed, and the date.</p></div>
+      </div>
+      <p>One number is enough to begin. It will tell you how much of the same work sits under the rest of your reports.</p>
+
+      <h2>How We Work on This</h2>
+      <p>Martin Consulting Solutions is a senior-led practice in Tallahassee, founded in 2021. On an engagement we write down how the work runs today before proposing a change, agree definitions with the people who own them, and keep a record of each decision and the reason for it. The person you meet does the work.</p>
+      <p><a href="/#contact">Start a conversation</a>, or see every resource in the <a href="/resources/">MCS resource library</a>.</p>
+
+      <h2>Sources</h2>
+      <ol>
+        <li>Business Architecture Guild and the Federation of Enterprise Architecture Professional Organizations, May 20, 2017: Collaborative Industry Consortium Announces New Definition of Business Architecture. <a href="https://www.pr.com/press-release/717048">https://www.pr.com/press-release/717048</a></li>
+        <li>National Institute of Standards and Technology, 2023: AI Risk Management Framework 1.0, Core, section 5.2 (Map). <a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/">https://airc.nist.gov/airmf-resources/airmf/5-sec-core/</a></li>
+      </ol>
+      <p class="text-sm" style="color:#64748b">Drafted with AI assistance and reviewed by Jeremy Martin before publication.</p>
+
+      <section id="pdf" class="pdf-card reveal mt-12 rounded-[1.5rem] p-6 shadow-lg sm:p-8" style="background:linear-gradient(135deg,#1e3349 0%,#2c4a6b 100%)">
+        <h2 style="margin-top:0;color:#fff;border-left-color:#e8a820">Want this as a one-page PDF?</h2>
+        <p style="color:#cbd5e1">Everything in the PDF is on this page, so you do not need to give us anything to read it. If a printable copy would help, enter your email and we will send it.</p>
+        <form class="library-form mt-5 space-y-4" data-resource="business-architecture-before-bi-and-ai" novalidate>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <label class="block text-sm font-medium" style="color:#e2e8f0">Email
+              <input type="email" name="email" required autocomplete="email" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 focus:border-sky focus:outline-none" />
+            </label>
+            <label class="block text-sm font-medium" style="color:#e2e8f0">First name (optional)
+              <input type="text" name="name" autocomplete="given-name" maxlength="80" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-base text-slate-900 focus:border-sky focus:outline-none" />
+            </label>
+          </div>
+          <div aria-hidden="true" style="position:absolute;left:-9999px;height:0;overflow:hidden">
+            <label>Company website <input type="text" name="company_url" tabindex="-1" autocomplete="off" /></label>
+          </div>
+          <label class="flex items-start gap-3 text-sm" style="color:#e2e8f0">
+            <input type="checkbox" name="updates" class="mt-1 h-4 w-4 rounded border-slate-300" />
+            <span>Also tell me when the next resource is out. One email per new resource, and nothing else.</span>
+          </label>
+          <button type="submit" class="rounded-xl px-6 py-3 text-sm font-bold text-navy shadow transition hover:brightness-105 disabled:opacity-60" style="background:linear-gradient(135deg,#e8a820,#f0c050)">Email me the PDF</button>
+          <p class="form-status text-sm font-medium" role="status" aria-live="polite"></p>
+          <p class="text-xs leading-5" style="margin-top:0.5rem;color:#94a3b8">We use your email to send this one PDF from info@martincs.org. You are not added to a list unless you tick the box, and we never sell or share your address.</p>
+        </form>
+      </section>
+
+
+      <section class="mt-12 border-t border-slate-200 pt-8">
+        <h2 style="margin-top:0;font-size:1.1rem">Who wrote this?</h2>
+        <p>Jeremy Martin is a Senior Business Architect and the founder of Martin Consulting Solutions LLC in Tallahassee, Florida. The firm works in business architecture, digital transformation, and AI strategy. Questions go to <a href="mailto:info@martincs.org">info@martincs.org</a>.</p>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="px-6 py-8" style="background: #0f1f33;">
+    <div class="mx-auto flex max-w-6xl flex-col items-center gap-4 sm:flex-row sm:justify-between">
+      <img src="/logo.png" alt="Martin Consulting Solutions" class="h-8 w-auto brightness-0 invert opacity-70" />
+      <p class="text-xs text-slate-500">© 2026 Martin Consulting Solutions LLC. All rights reserved.</p>
+      <div class="flex gap-4 text-xs text-slate-500">
+        <a href="/resources/" class="transition hover:text-slate-300">Resources</a>
+        <a href="mailto:info@martincs.org" class="transition hover:text-slate-300">info@martincs.org</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/site.js" defer></script>
+  <script src="/resources/library.js" defer></script>
+</body>
+</html>
